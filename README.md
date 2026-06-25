@@ -38,23 +38,23 @@
 <table align="center">
 <tr>
 <td align="center" width="200">
-<img src="https://img.icons8.com/fluency/96/000000/neural-network.png" width="70"/><br>
-<b>🧠 Neural Networks</b><br>
+<div style="font-size:48px;">🧠</div>
+<b>Neural Networks</b><br>
 <sub>From single neuron to MLP</sub>
 </td>
 <td align="center" width="200">
-<img src="https://img.icons8.com/fluency/96/000000/3d-select-point.png" width="70"/><br>
-<b>📊 3D Visualizations</b><br>
+<div style="font-size:48px;">📊</div>
+<b>3D Visualizations</b><br>
 <sub>Loss surfaces, attention maps</sub>
 </td>
 <td align="center" width="200">
-<img src="https://img.icons8.com/fluency/96/000000/source-code.png" width="70"/><br>
-<b>💻 Real Code</b><br>
+<div style="font-size:48px;">💻</div>
+<b>Real Code</b><br>
 <sub>PyTorch + TensorFlow</sub>
 </td>
 <td align="center" width="200">
-<img src="https://img.icons8.com/fluency/96/000000/graduation-cap.png" width="70"/><br>
-<b>🎯 Interview Ready</b><br>
+<div style="font-size:48px;">🎓</div>
+<b>Interview Ready</b><br>
 <sub>Q&A every chapter</sub>
 </td>
 </tr>
